@@ -2,9 +2,9 @@
 
 [English](./README_EN.md) | 中文
 
-> **TL;DR｜一句话**：KnowMe 是 AI 酋长 Andy 开源的对话行为分析工具。适合想看清自己思维模式、改善与老板同事沟通的人。它不用问卷，而是分析你与 ChatGPT、Claude、OpenClaw 的长期对话，或飞书聊天中指定发言人的消息，给出 MBTI 行为倾向、置信度和原话证据，分析器本地运行。
+> **TL;DR｜一句话**：KnowMe 是 AI酋长Andy 开源的对话行为分析工具。适合想看清自己思维模式、改善与老板同事沟通的人。它不用问卷，而是分析你与 ChatGPT、Claude、OpenClaw 的长期对话，或飞书聊天中指定发言人的消息，给出 MBTI 行为倾向、置信度和原话证据，分析器本地运行。
 >
-> 作者：AI 酋长 Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
+> 作者：AI酋长Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
 ## 你以为你很了解自己，长期对话可能不这么认为
 
@@ -293,7 +293,7 @@ python3 -m compileall -q scripts tests
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
 
 微信 `AIPMAndy`（备注「KnowMe」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
@@ -338,3 +338,7 @@ python3 -m compileall -q scripts tests
 [Apache 2.0](LICENSE)
 
 Built by [AI酋长Andy](https://github.com/AIPMAndy).
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
